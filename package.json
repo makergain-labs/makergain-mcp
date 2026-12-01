@@ -1,6 +1,7 @@
 {
   "name": "makergain-mcp",
-  "version": "0.1.0",
+  "version": "0.1.1",
+  "mcpName": "io.github.makergain-labs/makergain-mcp",
   "description": "Public read-only MCP server, CLI, and Agent Skill for MakerGain — sourced AI business cases, revenue disclosures, pricing models, and independent maker profiles.",
   "type": "module",
   "license": "MIT",

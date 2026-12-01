@@ -2,7 +2,7 @@ export const SUPPORTED_LOCALES = ["en", "zh", "zh-tw", "ja", "ko"];
 
 export const DEFAULT_ORIGIN = (process.env.MAKERGAIN_ORIGIN || "https://makergain.com").replace(/\/+$/, "");
 const DEFAULT_TTL_MS = Number(process.env.MAKERGAIN_CACHE_TTL_MS || 15 * 60 * 1000);
-const USER_AGENT = "makergain-mcp/0.1.0 (+https://makergain.com)";
+const USER_AGENT = "makergain-mcp/0.1.1 (+https://makergain.com)";
 
 const cache = new Map();
 

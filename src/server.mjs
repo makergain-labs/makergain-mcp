@@ -6,7 +6,7 @@ const DEFAULT_VERSION = "2025-03-26";
 
 export const SERVER_INFO = {
   name: "makergain-mcp",
-  version: "0.1.0",
+  version: "0.1.1",
 };
 
 export const SERVER_INSTRUCTIONS = [
