@@ -1,0 +1,20 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-10-17/server.schema.json",
+  "name": "com.makergain/makergain-mcp",
+  "description": "Read-only MCP server for MakerGain — sourced AI business cases, revenue disclosures, pricing models, and independent maker profiles.",
+  "repository": {
+    "url": "https://github.com/makergain-labs/makergain-mcp",
+    "source": "github"
+  },
+  "version": "0.1.0",
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "makergain-mcp",
+      "version": "0.1.0",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ]
+}

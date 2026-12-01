@@ -1,0 +1,49 @@
+{
+  "name": "makergain-mcp",
+  "version": "0.1.0",
+  "description": "Public read-only MCP server, CLI, and Agent Skill for MakerGain — sourced AI business cases, revenue disclosures, pricing models, and independent maker profiles.",
+  "type": "module",
+  "license": "MIT",
+  "homepage": "https://makergain.com",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/makergain-labs/makergain-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/makergain-labs/makergain-mcp/issues"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "makergain",
+    "ai-business-cases",
+    "indie-hackers",
+    "saas-benchmarks",
+    "mrr",
+    "pricing",
+    "agent-skill",
+    "cli"
+  ],
+  "bin": {
+    "makergain-mcp": "./bin/makergain-mcp.mjs",
+    "makergain": "./bin/makergain.mjs"
+  },
+  "files": [
+    "bin/",
+    "src/",
+    "skills/",
+    "server.json",
+    "smithery.yaml",
+    "README.md",
+    "README.zh-CN.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "start": "node ./bin/makergain-mcp.mjs",
+    "cli": "node ./bin/makergain.mjs",
+    "test": "node --test test/*.test.mjs"
+  }
+}
