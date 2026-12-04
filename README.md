@@ -1,5 +1,10 @@
 # MakerGain MCP, CLI & Agent Skill
 
+[![npm version](https://img.shields.io/npm/v/makergain-mcp.svg)](https://www.npmjs.com/package/makergain-mcp)
+[![npm downloads](https://img.shields.io/npm/dm/makergain-mcp.svg)](https://www.npmjs.com/package/makergain-mcp)
+[![Official MCP Registry](https://img.shields.io/badge/MCP%20Registry-listed-2563eb)](https://registry.modelcontextprotocol.io/v0/servers?search=io.github.makergain-labs/makergain-mcp)
+[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](./LICENSE)
+
 [![MakerGain MCP server on Glama](https://glama.ai/mcp/servers/makergain-labs/makergain-mcp/badges/score.svg)](https://glama.ai/mcp/servers/makergain-labs/makergain-mcp)
 
 <a href="https://mcprush.com/to/makergain-mcp?ref=badge">
