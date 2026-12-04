@@ -2,6 +2,14 @@
 
 [![MakerGain MCP server on Glama](https://glama.ai/mcp/servers/makergain-labs/makergain-mcp/badges/score.svg)](https://glama.ai/mcp/servers/makergain-labs/makergain-mcp)
 
+<a href="https://mcprush.com/to/makergain-mcp?ref=badge">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://mcprush.com/badge/makergain-mcp/card.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://mcprush.com/badge/makergain-mcp/card.svg?theme=light" />
+    <img width="380" height="200" src="https://mcprush.com/badge/makergain-mcp/card.svg?theme=light" alt="Makergain MCP server" />
+  </picture>
+</a>
+
 > **Public read-only MCP server, CLI, and Agent Skill for [MakerGain](https://makergain.com)** — a no-hype, sourced-only archive of real AI business cases, pricing models, acquisition channels, revenue disclosures, and independent maker profiles across 5 languages (`en`, `zh`, `zh-tw`, `ja`, `ko`).
 
 [中文文档](./README.zh-CN.md) · [MakerGain Website](https://makergain.com/en/) · [MRR Rankings](https://makergain.com/en/rankings/) · [Daily AI Signals](https://makergain.com/en/signals/)

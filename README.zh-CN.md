@@ -1,5 +1,15 @@
 # MakerGain MCP、CLI 与 Agent Skill
 
+[![MakerGain MCP server on Glama](https://glama.ai/mcp/servers/makergain-labs/makergain-mcp/badges/score.svg)](https://glama.ai/mcp/servers/makergain-labs/makergain-mcp)
+
+<a href="https://mcprush.com/to/makergain-mcp?ref=badge">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://mcprush.com/badge/makergain-mcp/card.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://mcprush.com/badge/makergain-mcp/card.svg?theme=light" />
+    <img width="380" height="200" src="https://mcprush.com/badge/makergain-mcp/card.svg?theme=light" alt="Makergain MCP server" />
+  </picture>
+</a>
+
 > **[MakerGain](https://makergain.com/zh/) 官方公开只读 MCP 服务、命令行工具与 Agent Skill** —— 为你的 AI 编程助手和调研 Agent 提供有公开出处的真实 AI 商业案例、收费模式、获客渠道与独立开发者档案（支持 `zh` / `en` / `zh-tw` / `ja` / `ko` 五语）。
 
 [English README](./README.md) · [MakerGain 中文站](https://makergain.com/zh/) · [MRR 榜单](https://makergain.com/zh/rankings/) · [每日 AI 商业信号](https://makergain.com/zh/signals/)
